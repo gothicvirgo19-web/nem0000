@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./images/logo.png">
+    <meta name="description" content="Фитнес клуб Kropp. Тренировки, кроссфит и фитнес программы.">
+    <meta name="keywords" content="фитнес, спортзал, кроссфит, тренировки, фитнес клуб">
+    <meta property="og:title" content="Фитнес клуб Kropp">
+    <meta property="og:description" content="Современный фитнес клуб">
+    <meta property="og:type" content="website">
+    <title>Фитнес сайт</title>
+</head>
+<body>
+    <header class="header">
+        <a href="/" class="header-logo">
+            <img src="./images/logo.png" alt="логотип" class="header-logo-img"
+            width="135" height="25">
+        </a>
+
+        <nav class="header-menu">
+            <ul class="header-menu-list">
+                <li class="header-menu-item">
+                    <a href="" class="header-menu-link is-current">Главная</a>
+                </li>
+                <li class="header-menu-item">
+                    <a href="#trening-types" class="header-menu-link">Страницы</a>
+                </li>
+                <li class="header-menu-item">
+                    <a href="#join-us" class="header-menu-link">Портфолио</a>
+                </li>
+                <li class="header-menu-item">
+                    <a href="#join-us-body" class="header-menu-link">Блог</a>
+                </li>
+                <li class="header-menu-item">
+                    <a href="#calculate" class="header-menu-link">Магазин</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="header-book-button button" type="button">Записаться</button>
+
+            <button class="header-burger-button" id="burger" type="button" aria-label="Меню">
+                <span class="header-burger-button-line"></span>
+                <span class="header-burger-button-line"></span>
+                <span class="header-burger-button-line"></span>
+            </button>
+        </div>
+
+    </header>
+
+    <main class="content">
+        <h1 class="visually-hidden">Фитнес клуб Kroop</h1>
+
+        <section class="banner">
+            <h2 class="visually-hidden">Предстоящие события</h2>
+
+            <div class="banner-body">
+                <div class="banner-info">
+                    Новое событие <br>
+                    уже скоро / <time datetime="06-07">7 июня</time>&nbsp; - &nbsp;<time datetime="06-13">13</time>
+                </div>
+                <h3 class="banner-title">кроссфит</h3>
+            </div>
+
+            <div class="banner-pagination">
+                <ul class="banner-pagination-list">
+                    <li class="banner-pagination-item">
+                        <button class="banner-pagination-button"
+                        type="button"></button>
+                    </li>
+                    <li class="banner-pagination-item">
+                        <button class="banner-pagination-button"
+                        type="button"></button>
+                    </li>
+                    <li class="banner-pagination-item">
+                        <button class="banner-pagination-button is-current"
+                        type="button"></button>
+                    </li>
+                </ul>
+            </div>
+            
+        </section>
+
+        <section class="mativation">
+            <h2 class="visually-hidden">Мотивация</h2>
+            <ul class="mativation-list">
+                <li class="mativation-item">
+                    <div class="mativation-card container">
+                        
+                        <div class="mativation-card-body">
+                            <h3 class="mativation-card-title backdrop-title title-medium"
+                            data-title="Strong">
+                                Будь собой, только сильнее!<br>
+                                Сила — внутри тебя
+                            </h3>
+
+                            <div class="mativation-card-description">
+                                <p>Наш труд сегодня — это залог стабильности <br>
+                                     и процветания всего сообщества в будущем.</p>
+                            </div>
+
+                            <a href="/" class="mativation-card-button button transparent">
+                                Узнать больше
+                            </a>
+                        </div>
+
+                        <img src="./images/motivation1.jpg" alt="Мужик на турнике" class="mativation-img" width="518" height="760">
+                    </div>
+                </li>
+                
+                <li class="mativation-item">
+                    <div class="mativation-card container">
+                        
+                        <div class="mativation-card-body">
+                            <h3 class="mativation-card-title backdrop-title title-medium"
+                            data-title="Start">
+                               Сегодня — лучший день
+                            </h3>
+
+                            <div class="mativation-card-description">
+                                <p>Отбросьте сомнения и сделайте первый шаг.<br>
+                                Продолжайте до конца</p>
+                            </div>
+
+                            <a href="/" class="mativation-card-button button transparent">
+                                Узнать больше
+                            </a>
+                        </div>
+
+                        <img src="./images/motivation2.jpg" alt="Мужик на турнике" class="mativation-img" width="518" height="760">
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section id="trening-types" class="trening-types">
+            <h2 class="visually-hidden">Типы тренировок</h2>
+            <ul class="trening-types-list">
+                <li class="trening-types-item">
+                    <img src="./icons/trening-1.svg" alt="" class="trening-item-img"
+                    width="150" height="140">
+                    <h3 class="trening-types-title">Накачка</h3>
+                </li>
+                <li class="trening-types-item">
+                    <img src="./icons/traning-2.svg" alt="" class="trening-item-img"
+                    width="150" height="140">
+                    <h3 class="trening-types-title">Арон джим</h3>
+                </li>
+                <li class="trening-types-item">
+                    <img src="./icons/trening-3.svg" alt="" class="trening-item-img"
+                    width="150" height="140">
+                    <h3 class="trening-types-title">Фит и тонус</h3>
+                </li>
+                <li class="trening-types-item">
+                    <img src="./icons/trening-4.svg" alt="" class="trening-item-img"
+                    width="150" height="140">
+                    <h3 class="trening-types-title">Форза</h3>
+                </li>
+                <li class="trening-types-item">
+                    <img src="./icons/trening-5.svg" alt="" class="trening-item-img"
+                    width="150" height="140">
+                    <h3 class="trening-types-title">Баланс фитнес</h3>
+                </li>
+                <li class="trening-types-item">
+                    <img src="./icons/trening-6.svg" alt="" class="trening-item-img"
+                    width="150" height="140">
+                    <h3 class="trening-types-title">Скульптура тела</h3>
+                </li>
+            </ul>
+        </section>
+
+        <section id="join-us" class="join-us">
+            <div class="join-us-video-wraper">
+                <video src="" class="join-us-video"
+                width="960" height="600" poster="./images/join-us.jpg">
+                </video>
+                <button class="join-us-button" type="button">Воспроизвести</button>
+
+            </div>
+            <div id="join-us-body" class="join-us-body container">
+                <h2 class="join-us-title">Присоединяйся</h2>
+
+                <form class="join-us-form">
+                    <header class="join-us-form-header">
+                        <h3 class="join-us-form-title backdrop-title title-medium centeret title-big"
+                        data-title="go!">
+                            Начни здесь
+                        </h3>
+                        <div class="join-us-form-subtitle">
+                            заполни форму ниже, чтобы начать<br>свой путь
+                        </div>
+                    </header>
+                    <div class="join-us-form-body">
+                        <label class="visually-hidden" for="username">Имя</label>
+                        <input type="text" 
+                        class="join-us-form-input input" 
+                        id="username" placeholder="Имя" required minlength="2"
+                        />
+
+                        <label class="visually-hidden" for="email">Email</label>
+                        <input type="email" 
+                        class="join-us-form-input input" 
+                        id="email" placeholder="Email" required
+                        />
+
+                        <button class="join-us-form-buttom button transparent" 
+                        type="submit">Подписаться</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+        <section class="lokation">
+              <div class="lokation-map-container">
+                <div style="position:relative;overflow:hidden; width:100%; height:600px;">
+                    <a href="https://yandex.ru/maps/org/mezhdunarodny_institut_dizayna_i_servisa/1113168468/?utm_medium=mapframe&utm_source=maps" 
+                    style="color:#eee;font-size:12px;position:absolute;top:0px;" 
+                    target="_blank">
+                    Международный институт дизайна и сервиса
+                    </a>
+                    <a href="https://yandex.ru/maps/56/chelyabinsk/category/university/184106140/?utm_medium=mapframe&utm_source=maps" 
+                    style="color:#eee;font-size:12px;position:absolute;top:14px;" 
+                    target="_blank">
+                    ВУЗ в Челябинске
+                    </a>
+                    <a href="https://yandex.ru/maps/56/chelyabinsk/category/college/184106236/?utm_medium=mapframe&utm_source=maps" 
+                    style="color:#eee;font-size:12px;position:absolute;top:28px;" 
+                    target="_blank">
+                    Колледж в Челябинске
+                    </a>
+                    <iframe title="Карта расположения фитнес клуба" src="https://yandex.ru/map-widget/v1/?ll=61.320340%2C55.198415&mode=search&oid=1113168468&ol=biz&sctx=ZAAAAAgBEAAaKAoSCYpXWdsUr05AEZ%2BPMuIClEtAEhIJ3zR9dsD17D8Rjq89syRA1z8iBgABAgMEBSgKOABA%2FMwGSAFqAnJ1nQHNzMw9oAEAqAEAvQHBtI7NwgEL1LTmkgTC5Nj56AWCAgrQnNC40LTQuNGBigIAkgIAmgIMZGVza3RvcC1tYXBz&sll=61.322666%2C55.198268&sspn=0.011431%2C0.006469&text=%D0%9C%D0%B8%D0%B4%D0%B8%D1%81&z=16.95" 
+                            width="100%" 
+                            height="600" 
+                            frameborder="0" 
+                            allowfullscreen="true" 
+                            style="position:relative; border:0;">
+                    </iframe>
+                </div>
+            </div>
+            <!-- Яндекс карта, шаблон взять с офицального сайта -->
+
+            <div class="lokation-body">
+                <h2 class="lokation-title title-medium backdrop-title centeret"
+                data-title="look">Найди нас рядом с тобой</h2>
+
+                <div class="location-description">
+                    <p>Мы всегда рядом — найди ближайший клуб<br>
+                    и начни тренироваться уже сегодня</p>
+                </div>
+
+                <a href="/" class="location-button button transparent">Узнать больше</a>
+            </div>
+        </section>
+
+        <section class="family">
+            <header class="family-header container">
+                <h2 class="family-title title-big backdrop-title centeret title-medium"
+                data-title="Part">
+                    стань частью нас
+                </h2>
+                <div class="family-description">
+                    <p>Тренировки помогают думать и чувствовать себя лучше. Присоединяйся!</p>
+                </div>
+            </header>
+
+            <div class="family-body">
+                <img src="./icons/famyli-1.jpg" alt="" class="family-img"
+                width="414px" height="479px">
+                <img src="./icons/family-2.jpg" alt="" class="family-img"
+                width="744px" height="479px">
+                <img src="./icons/family-3.jpg" alt="" class="family-img"
+                width="396px" height="479px">
+                <img src="./icons/family-4.jpg" alt="" class="family-img"
+                width="396px" height="479px">
+                <img src="./icons/famyli-1.jpg" alt="" class="family-img"
+                width="414px" height="479px">
+            </div>
+        </section>
+
+        <section id="calculate" class="calculate">
+            <div class="calculate-inner container">
+                <div class="calculate-body">
+                    <h2 class="calculate-title title-medium backdrop-title"
+                    data-title="BMI">Рассчитай свой ИМТ</h2>
+
+                    <div class="calculate-description">
+                        <p>Узнай свой индекс массы тела и получи<br>
+                        персональные рекомендации по тренировкам</p>
+                    </div>
+
+                    <form class="calculate-form">
+                        <div class="calculate-form-body">
+                            <label class="visually-hidden" for="height">Рост</label>
+                            <input type="number" 
+                            class="calculate-input input" 
+                            id="height" placeholder="Рост / см"/>
+
+                            <label class="visually-hidden" for="weight">Вес</label>
+                            <input type="number" 
+                            class="calculate-input input" 
+                            id="weight" placeholder="Вес / кг"/>
+
+                            <label class="visually-hidden" for="age">Возраст</label>
+                            <input type="number" 
+                            class="calculate-input input" 
+                            id="age" placeholder="Возраст"/>
+
+                            <label class="visually-hidden" for="gender">Пол</label>
+                            <select class="calculate-input input" id="gender">
+                                <option value="" disabled selected>Пол</option>
+                                <option value="male">Мужской</option>
+                                <option value="female">Женский</option>
+                            </select>
+
+                            <label class="visually-hidden" for="activeti-factor">Коэффициент активности</label>
+                            <select class="calculate-input input wide" id="activeti-factor">
+                                <option value="" disabled selected>Выберите коэффициент активности:</option>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                            </select>
+
+                        </div>
+                        <button class="calculate-button button transparent"
+                        type="submit">Рассчитать</button>
+                    </form>
+                </div>
+
+                <div class="calculate-table-wraper">
+                    <table class="calculate-table">
+                        <thead>
+                            <tr>
+                                <th>ИМТ</th>
+                                <th>Статус веса</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Ниже 18.5</td>
+                                <td>Недостаточный вес</td>
+                            </tr>
+                            <tr>
+                                <td>18.5 — 24.9</td>
+                                <td>Норма</td>
+                            </tr>
+                            <tr>
+                                <td>25.0 — 29.9</td>
+                                <td>Избыточный вес</td>
+                            </tr>
+                              <tr>
+                                <td>30.0 и выше</td>
+                                <td>Ожирение</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="2"><strong>БМУ</strong> Базальный метаболизм / <strong>ИМТ</strong> Индекс массы тела</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <footer class="footer-main">
+            <div class="footer-main-inner container">
+                <header class="footer-header">
+                    <a href="/" class="footer-logo">
+                    <img src="./images/logo.png" alt="логотип" class="footer-logo-img"
+                    width="270" height="50" loading="lazy">
+                    </a>
+                    <p class="footer-description">
+                        Вы можете написать нам на <a href="mailto:kropp@qodeinteractive.com">kropp@qodeinteractive.com</a>
+                        по любым<br>дополнительным вопросам
+                    </p>
+                </header>
+                
+                <div class="footer-body">
+
+                    <div class="footer-column">
+                        <h2 class="footer-column-title">О нас</h2>
+                        <p class="footer-avout">
+                            Перестань быть жирным —<br>
+                            мы тебе поможем брат,<br>
+                            наверное.
+                        </p>
+                    </div>
+
+                    <div class="footer-column">
+                        <h2 class="footer-column-title">Часы работы</h2>
+                        <div class="footer-shedule">
+                            Понедельник — пятница<br>
+                            <time datetime="">05:30 — 24:00</time>
+                        </div>
+                        <div class="footer-shedule">
+                            Выходные дни<br>
+                            <time datetime="">00:00 — 24:00</time>
+                        </div>
+                    </div>
+
+                    <div class="footer-column">
+                        <h2 class="footer-column-title">Адрес</h2>
+                        <address class="footer-adress">
+                                г. Челябинск, ул. Ворошилова, 12
+                        </address>
+                        <div class="footer-contact">
+                            <ul class="footer-contact-list">
+                                <li class="footer-contact-item">
+                                    <a href="mailto:kropp@qodeinteractive.com" class="footer-contact-link">kropp@qodeinteractive.com</a>
+                                </li>
+                                <li class="footer-contact-item">
+                                    <a href="tel:+17184076400" class="footer-contact-link">+8 800 535 35 35</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h2 class="footer-column-title has-arrow">начать сейчас</h2>
+                        <form class="footer-subscribe">
+                            <label for="subscribe-email" class="visually-hidden">Email</label>
+                            <input type="email" class="footer-subscribe-input input" 
+                            id="subscribe-email" placeholder="Email">
+
+                            <button class="footer-subscribe-button" type="submit" aria-label="Подписаться на рассылку"></button>
+                        </form>
+
+                        <div class="footer-soc1als">
+                            <ul class="footer-soc1als-list">
+                                <li class="footer-soc1als-item">
+                                    <a href="/" class="footer-soc1als-link" target="_blank" aria-label="Социальная сеть 1"><img src="./icons/footer-1.svg" alt=""
+                                        width=""></a>
+                                </li>
+                                <li class="footer-soc1als-item">
+                                    <a href="/" class="footer-soc1als-link" target="_blank" aria-label="Социальная сеть 2"><img src="./icons/footer-2.svg" alt=""></a>
+                                </li>
+                                <li class="footer-soc1als-item">
+                                    <a href="/" class="footer-soc1als-link" target="_blank"><img src="./icons/footer-3.svg" alt=""></a>
+                                </li>
+                                <li class="footer-soc1als-item">
+                                    <a href="/" class="footer-soc1als-link" target="_blank"><img src="./icons/footer-4.svg" alt=""></a>
+                                </li>
+                                <li class="footer-soc1als-item">
+                                    <a href="/" class="footer-soc1als-link" target="_blank"><img src="./icons/footer-5.svg" alt=""></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <footer class="footer-extra">
+            <div class="footer-extra-inner container"> 
+                <div class="footer-copirate">© 2026 Верстка Шукюров Ильхам Джабирович все права не защищены</div>
+            </div>
+        </footer>
+
+    </footer>
+    <script src="/js/script.js"></script>
+</body>
+</html>
